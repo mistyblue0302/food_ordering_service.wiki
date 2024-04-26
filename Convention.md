@@ -3,6 +3,27 @@
 - https://google.github.io/styleguide/javaguide.html
 - tab / indent : 4 size
 
+## Commit Message Convention
+
+- 기본적으로 한글로 작성한다.
+
+```
+[#issueNumber] <type>: <title>
+```
+
+### type
+- feat: 기존에 없던 기능 추가
+- fix: 이슈 수정
+- docs: 코드와는 상관이 없는 문서가 추가 및 수정 될 경우
+- style: 코드 포맷팅, 세미콜론 누락, 코드 변경이 없는 경우
+- design: 디자인이 변경되어 해당 부분을 수정하는 코드를 짤 경우
+- refactor: 코드 리팩토링할 경우
+- test: 테스트 코드 관련 작업을 할 경우
+- chore: 프로젝트 설정 관련 작업을 할 경우
+
+### title
+:(콜론) 뒤 공백 하나를 두고 작성한다.
+
 ## Git Branch 전략
 
 ### Github flow
