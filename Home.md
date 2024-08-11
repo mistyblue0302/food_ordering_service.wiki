@@ -31,4 +31,4 @@
 - H2
 - GitHub Actions
 - JaCoCo
-- Swagger
+
