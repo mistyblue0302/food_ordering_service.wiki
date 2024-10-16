@@ -28,6 +28,7 @@
 - Gradle
 - JPA
 - MySQL
+- Redis
 - H2
 - GitHub Actions
 - JaCoCo
